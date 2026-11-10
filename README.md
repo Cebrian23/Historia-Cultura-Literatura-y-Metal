@@ -33,13 +33,12 @@ El frontend contiene rutas, layout, componentes e islas. Sus handlers solicitan 
 
 ```mermaid
 flowchart LR
-  U[Usuario] --> F[Frontend: Deno Fresh + Preact]
-  F -->|GET JSON con Axios| A[API REST: Deno + TypeScript]
-  A --> T[Transformadores de utilities/]
-  T --> M[(MongoDB: Historical-Music)]
-  M --> T
-  T --> A
-  A --> F
+  U[Usuario] --> FE[Front End: <br/> Deno Fresh + Preact]
+  FE -->|Peticiones HTTP| API[API Rest: <br/> Deno + TypeScript]
+  API --> |Envío de datos| DB[(MongoDB)]
+  API --> |Petición de datos| DB
+  DB --> |Devolución de datos| API
+  API --> |Devolución de datos| FE
 ```
 
 Responsabilidades:
