@@ -1,4 +1,4 @@
-# Historia, Cultura, Literatura y Metal
+# ECE I: Historia, Cultura, Literatura y Metal
 
 Aplicación Full Stack de consulta que conecta contenidos históricos, culturales y literarios con canciones y álbumes de rock y heavy metal. Está formada por un frontend web con **Deno Fresh/Preact** y una **API REST en TypeScript sobre Deno**.
 
@@ -14,6 +14,7 @@ Aplicación Full Stack de consulta que conecta contenidos históricos, culturale
 - [API REST](#api-rest)
 - [Estructura de los proyectos](#estructura-de-los-proyectos)
 - [Despliegue](#despliegue)
+- [Autoría](#autoría)
 
 ## Resumen del proyecto
 
@@ -242,3 +243,8 @@ A través de los siguientes enlaces se puede acceder tanto al backend como al fr
 
 - `Front_End`: https://ece-i-front-end.onrender.com
 - `Back_End`: https://ece-i-back-end.onrender.com
+
+## Autoría
+Proyecto desarrollado como parte de la asignatura de Evaluación de las Capacidades en la Empresa I (ECE I) - Universidad de Nebrija 2025-2026.
+
+Copyright (c) 2025 Miguel Ángel Cebrián.
