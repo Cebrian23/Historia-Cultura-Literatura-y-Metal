@@ -44,15 +44,15 @@ export const Topics = async (Topic: SongDB | AlbumDB, FesCol: Collection<Festivi
                              MithCol: Collection<MithDB>, BookCol: Collection<BookDB>,
                              WriCol: Collection<WriterDB>,
 ): Promise<Topics_Short> => {
-    const festivities = await FesCol.find({_id: {$in: Topic.talk_about}}).toArray();
-    const events = await EveCol.find({_id: {$in: Topic.talk_about}}).toArray();
-    const heraldries = await HerCol.find({_id: {$in: Topic.talk_about}}).toArray();
-    const monuments = await MonCol.find({_id: {$in: Topic.talk_about}}).toArray();
-    const organizations = await OrgCol.find({_id: {$in: Topic.talk_about}}).toArray();
-    const people = await PeoCol.find({_id: {$in: Topic.talk_about}}).toArray();
-    const legends = await LegCol.find({_id: {$in: Topic.talk_about}}).toArray();
-    const miths = await MithCol.find({_id: {$in: Topic.talk_about}}).toArray();
-    const books = await BookCol.find({_id: {$in: Topic.talk_about}}).toArray();
+    const festivities: FestivityDB[] = await FesCol.find({_id: {$in: Topic.talk_about}}).toArray();
+    const events: EventDB[] = await EveCol.find({_id: {$in: Topic.talk_about}}).toArray();
+    const heraldries: HeraldryDB[] = await HerCol.find({_id: {$in: Topic.talk_about}}).toArray();
+    const monuments: MonumentDB[] = await MonCol.find({_id: {$in: Topic.talk_about}}).toArray();
+    const organizations: OrganizationDB[] = await OrgCol.find({_id: {$in: Topic.talk_about}}).toArray();
+    const people: PersonDB[] = await PeoCol.find({_id: {$in: Topic.talk_about}}).toArray();
+    const legends: LegendDB[] = await LegCol.find({_id: {$in: Topic.talk_about}}).toArray();
+    const miths: MithDB[] = await MithCol.find({_id: {$in: Topic.talk_about}}).toArray();
+    const books: BookDB[] = await BookCol.find({_id: {$in: Topic.talk_about}}).toArray();
 
     return{
         festivities: festivities.map((festivity) => FestivityDBToFestivity(festivity)),
